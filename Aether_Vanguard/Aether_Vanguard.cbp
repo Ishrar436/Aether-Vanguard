@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Aether_Vanguard" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Aether_Vanguard" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="bin/Debug" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add library="sfml-graphics-d" />
+					<Add library="sfml-window-d" />
+					<Add library="sfml-system-d" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Aether_Vanguard" prefix_auto="1" extension_auto="1" />
+				<Option working_dir="C:/Program Files/CodeBlocks/MinGW/x86_64-w64-mingw32/bin" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="sfml-graphics" />
+					<Add library="sfml-window" />
+					<Add library="sfml-system" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-DSFML_STATIC" />
+			<Add directory="C:/Program Files/CodeBlocks/MinGW/x86_64-w64-mingw32/include" />
+			<Add directory="C:/Users/Hp/Downloads/SFML-3.0.2-windows-gcc-14.2.0-mingw-64-bit/SFML-3.0.2/include" />
+			<Add directory="C:/Users/Hp/OneDrive/Documents/Aether_Vanguard/Aether_Vanguard - Copy/include" />
+		</Compiler>
+		<Linker>
+			<Add option="-lwinmm" />
+			<Add library="freeglut" />
+			<Add library="opengl32" />
+			<Add library="glu32" />
+			<Add library="winmm" />
+			<Add library="gdi32" />
+			<Add library="sfml-audio" />
+			<Add library="sfml-system" />
+			<Add library="sfml-graphics" />
+			<Add directory="C:/Program Files/CodeBlocks/MinGW/x86_64-w64-mingw32/lib" />
+			<Add directory="C:/Users/Hp/Downloads/SFML-3.0.2-windows-gcc-14.2.0-mingw-64-bit/SFML-3.0.2/lib" />
+		</Linker>
+		<Unit filename="include/GameManager.h" />
+		<Unit filename="include/MeteorManager.h" />
+		<Unit filename="include/MusicManager.h" />
+		<Unit filename="include/PickupManager.h" />
+		<Unit filename="include/Ui.h" />
+		<Unit filename="include/mysystem.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="src/Background.cpp" />
+		<Unit filename="src/Bullet.cpp" />
+		<Unit filename="src/BulletManager.cpp" />
+		<Unit filename="src/Enemy.cpp" />
+		<Unit filename="src/EnemyManager.cpp" />
+		<Unit filename="src/GameManager.cpp" />
+		<Unit filename="src/LevelManager.cpp" />
+		<Unit filename="src/MeteorManager.cpp" />
+		<Unit filename="src/MusicManager.cpp" />
+		<Unit filename="src/PickupManager.cpp" />
+		<Unit filename="src/Player.cpp" />
+		<Unit filename="src/Shape.cpp" />
+		<Unit filename="src/Ui.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>

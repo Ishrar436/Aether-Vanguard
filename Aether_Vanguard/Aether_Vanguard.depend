@@ -1,0 +1,1997 @@
+# depslib dependency file v1.0
+1767182544 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\main.cpp
+	<GL/glut.h>
+	<cstdlib>
+	<algorithm>
+	<ctime>
+	<cstdio>
+	"Player.h"
+	"Background.h"
+	"EnemyManager.h"
+	"BulletManager.h"
+
+1761571340 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\glut.h
+	"freeglut_std.h"
+
+1761571340 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\freeglut_std.h
+	<windows.h>
+	<EGL/egl.h>
+	<GLES/gl.h>
+	<GLES2/gl2.h>
+	<OpenGL/gl.h>
+	<OpenGL/glu.h>
+	<GL/gl.h>
+	<GL/glu.h>
+	<stdlib.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\windows.h
+	<_mingw.h>
+	<sdkddkver.h>
+	<winresrc.h>
+	<excpt.h>
+	<stdarg.h>
+	<windef.h>
+	<winbase.h>
+	<wingdi.h>
+	<winuser.h>
+	<winnls.h>
+	<wincon.h>
+	<winver.h>
+	<winreg.h>
+	<winnetwk.h>
+	<virtdisk.h>
+	<cderr.h>
+	<dde.h>
+	<ddeml.h>
+	<dlgs.h>
+	<lzexpand.h>
+	<mmsystem.h>
+	<nb30.h>
+	<rpc.h>
+	<shellapi.h>
+	<winperf.h>
+	<winsock.h>
+	<wincrypt.h>
+	<winefs.h>
+	<winscard.h>
+	<winspool.h>
+	<ole.h>
+	<ole2.h>
+	<commdlg.h>
+	<stralign.h>
+	<ole2.h>
+	<winsvc.h>
+	<mcx.h>
+	<imm.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_mingw.h
+	"_mingw_mac.h"
+	"_mingw_secapi.h"
+	"_cygwin.h"
+	<vadefs.h>
+	"sdks/_mingw_ddk.h"
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_mingw_mac.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_mingw_secapi.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_cygwin.h
+	<stddef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\stddef.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\crtdefs.h
+	<corecrt.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\corecrt.h
+	<_mingw.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winapifamily.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\vadefs.h
+	<_mingw.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sdks\_mingw_ddk.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sdkddkver.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winresrc.h
+	<winuser.rh>
+	<commctrl.rh>
+	<dde.rh>
+	<winnt.rh>
+	<dlgs.h>
+	<winver.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winuser.rh
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\commctrl.rh
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\dde.rh
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winnt.rh
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\dlgs.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winver.h
+	<_mingw.h>
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_mingw_unicode.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\excpt.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\stdarg.h
+	<_mingw_stdarg.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_mingw_stdarg.h
+	<vadefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\windef.h
+	<winapifamily.h>
+	<minwindef.h>
+	<winnt.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\minwindef.h
+	<_mingw.h>
+	<winapifamily.h>
+	<specstrings.h>
+	<winnt.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\specstrings.h
+	<sal.h>
+	<driverspecs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sal.h
+	<concurrencysal.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\concurrencysal.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\driverspecs.h
+	<specstrings.h>
+	<concurrencysal.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winnt.h
+	<_mingw_unicode.h>
+	<_mingw.h>
+	<ctype.h>
+	<excpt.h>
+	<winapifamily.h>
+	<apiset.h>
+	<specstrings.h>
+	<psdk_inc/intrin-impl.h>
+	<sdkddkver.h>
+	<basetsd.h>
+	<guiddef.h>
+	<x86intrin.h>
+	<emmintrin.h>
+	<emmintrin.h>
+	<pshpack4.h>
+	<poppack.h>
+	"pshpack4.h"
+	"pshpack2.h"
+	"poppack.h"
+	"pshpack2.h"
+	<pshpack2.h>
+	<poppack.h>
+	"poppack.h"
+	"pshpack8.h"
+	"poppack.h"
+	"poppack.h"
+	<string.h>
+	<pshpack8.h>
+	<poppack.h>
+	<ktmtypes.h>
+	"pshpack4.h"
+	"poppack.h"
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ctype.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\apiset.h
+	<_mingw.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\intrin-impl.h
+	<intrin.h>
+	<psdk_inc/intrin-impl.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\intrin.h
+	<crtdefs.h>
+	<setjmp.h>
+	<stddef.h>
+	<psdk_inc/intrin-impl.h>
+	<stdlib.h>
+	<errno.h>
+	<malloc.h>
+	<x86intrin.h>
+	<cpuid.h>
+	<mmintrin.h>
+	<mm3dnow.h>
+	<xmmintrin.h>
+	<emmintrin.h>
+	<pmmintrin.h>
+	<mm3dnow.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\setjmp.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\stdlib.h
+	<corecrt.h>
+	<corecrt_wstdlib.h>
+	<limits.h>
+	<sec_api/stdlib_s.h>
+	<malloc.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\corecrt_wstdlib.h
+	<corecrt.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\limits.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sec_api\stdlib_s.h
+	<stdlib.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\malloc.h
+	<crtdefs.h>
+	<mm_malloc.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\errno.h
+	<crtdefs.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\basetsd.h
+	<_mingw.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\guiddef.h
+	<_mingw.h>
+	<string.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\string.h
+	<crtdefs.h>
+	<sec_api/string_s.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sec_api\string_s.h
+	<string.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\pshpack4.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\poppack.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\pshpack2.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\pshpack8.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ktmtypes.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winbase.h
+	<_mingw_unicode.h>
+	<apisetcconv.h>
+	<winapifamily.h>
+	<minwinbase.h>
+	<bemapiset.h>
+	<debugapi.h>
+	<errhandlingapi.h>
+	<fibersapi.h>
+	<fileapi.h>
+	<handleapi.h>
+	<heapapi.h>
+	<ioapiset.h>
+	<interlockedapi.h>
+	<jobapi.h>
+	<libloaderapi.h>
+	<memoryapi.h>
+	<namedpipeapi.h>
+	<namespaceapi.h>
+	<processenv.h>
+	<processthreadsapi.h>
+	<processtopologyapi.h>
+	<profileapi.h>
+	<realtimeapiset.h>
+	<securityappcontainer.h>
+	<securitybaseapi.h>
+	<synchapi.h>
+	<sysinfoapi.h>
+	<systemtopologyapi.h>
+	<threadpoolapiset.h>
+	<threadpoollegacyapiset.h>
+	<utilapiset.h>
+	<wow64apiset.h>
+	<psdk_inc/intrin-impl.h>
+	<winerror.h>
+	<timezoneapi.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\apisetcconv.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\minwinbase.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\bemapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\debugapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\errhandlingapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\fibersapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\fileapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\handleapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\heapapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ioapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\interlockedapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\jobapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\libloaderapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\memoryapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\namedpipeapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\namespaceapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\processenv.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\processthreadsapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\processtopologyapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\profileapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\realtimeapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\securityappcontainer.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\securitybaseapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\synchapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sysinfoapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\systemtopologyapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\threadpoolapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\threadpoollegacyapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\utilapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wow64apiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winerror.h
+	<fltwinerror.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\fltwinerror.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\timezoneapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wingdi.h
+	<winapifamily.h>
+	<_mingw_unicode.h>
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack2.h>
+	<poppack.h>
+	<pshpack2.h>
+	<poppack.h>
+	<pshpack4.h>
+	<poppack.h>
+	<pshpack4.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\pshpack1.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winuser.h
+	<winapifamily.h>
+	<_mingw_unicode.h>
+	<apisetcconv.h>
+	<_mingw.h>
+	<stdarg.h>
+	<guiddef.h>
+	<libloaderapi.h>
+	<pshpack2.h>
+	<poppack.h>
+	<tvout.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\tvout.h
+	<guiddef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winnls.h
+	<winapifamily.h>
+	<datetimeapi.h>
+	<libloaderapi.h>
+	<stringapiset.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\datetimeapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<minwinbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\stringapiset.h
+	<apiset.h>
+	<apisetcconv.h>
+	<minwindef.h>
+	<winnls.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wincon.h
+	<_mingw_unicode.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winreg.h
+	<_mingw_unicode.h>
+	<winapifamily.h>
+	<reason.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\reason.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winnetwk.h
+	<winapifamily.h>
+	<_mingw_unicode.h>
+	<wnnc.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wnnc.h
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\virtdisk.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\cderr.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\dde.h
+	<windef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ddeml.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\lzexpand.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mmsystem.h
+	<winapifamily.h>
+	<mmsyscom.h>
+	<pshpack1.h>
+	<mciapi.h>
+	<mmiscapi.h>
+	<mmiscapi2.h>
+	<playsoundapi.h>
+	<mmeapi.h>
+	<timeapi.h>
+	<joystickapi.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mmsyscom.h
+	<winapifamily.h>
+	<pshpack1.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mciapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mmiscapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mmiscapi2.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\playsoundapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mmeapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<nt.h>
+	<ntrtl.h>
+	<nturtl.h>
+	<windows.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\timeapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\joystickapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<mmsyscom.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\nb30.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpc.h
+	<_mingw.h>
+	<windows.h>
+	<basetsd.h>
+	<pshpack8.h>
+	<rpcdce.h>
+	<rpcnsi.h>
+	<rpcnterr.h>
+	<excpt.h>
+	<winerror.h>
+	<rpcasync.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcdce.h
+	<_mingw_unicode.h>
+	<specstrings.h>
+	<guiddef.h>
+	<rpcdcep.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcdcep.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcnsi.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcnterr.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcasync.h
+	<_mingw_unicode.h>
+	<pshpack8.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\shellapi.h
+	<winapifamily.h>
+	<_mingw_unicode.h>
+	<specstrings.h>
+	<pshpack1.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winperf.h
+	<pshpack8.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winsock.h
+	<windows.h>
+	<_timeval.h>
+	<_bsd_types.h>
+	<inaddr.h>
+	<psdk_inc/_socket_types.h>
+	<psdk_inc/_fd_types.h>
+	<psdk_inc/_ip_types.h>
+	<psdk_inc/_ip_mreq1.h>
+	<psdk_inc/_wsadata.h>
+	<psdk_inc/_xmitfile.h>
+	<psdk_inc/_wsa_errnos.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_timeval.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\_bsd_types.h
+	<_mingw.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\inaddr.h
+	<_bsd_types.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_socket_types.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_fd_types.h
+	<psdk_inc/_socket_types.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_ip_types.h
+	<_bsd_types.h>
+	<inaddr.h>
+	<_timeval.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_ip_mreq1.h
+	<inaddr.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_wsadata.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_xmitfile.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\psdk_inc\_wsa_errnos.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wincrypt.h
+	<_mingw.h>
+	<_mingw_unicode.h>
+	<guiddef.h>
+	<winapifamily.h>
+	<apisetcconv.h>
+	<bcrypt.h>
+	<ncrypt.h>
+	<dpapi.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\bcrypt.h
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ncrypt.h
+	<winapifamily.h>
+	<bcrypt.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\dpapi.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winefs.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winscard.h
+	<_mingw_unicode.h>
+	<wtypes.h>
+	<winioctl.h>
+	"winsmcrd.h"
+	"SCardErr.h"
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wtypes.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<wtypesbase.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcndr.h
+	<pshpack8.h>
+	<basetsd.h>
+	<rpcnsip.h>
+	<rpcsal.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcnsip.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\rpcsal.h
+	<specstrings.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ole2.h
+	<winapifamily.h>
+	<pshpack8.h>
+	<winerror.h>
+	<objbase.h>
+	<oleauto.h>
+	<oleidl.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\objbase.h
+	<winapifamily.h>
+	<rpc.h>
+	<rpcndr.h>
+	<pshpack8.h>
+	<combaseapi.h>
+	<objidl.h>
+	<urlmon.h>
+	<propidl.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\combaseapi.h
+	<apiset.h>
+	<apisetcconv.h>
+	<rpc.h>
+	<rpcndr.h>
+	<pshpack8.h>
+	<stdlib.h>
+	<wtypesbase.h>
+	<unknwnbase.h>
+	<objidlbase.h>
+	<guiddef.h>
+	<cguid.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\wtypesbase.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<basetsd.h>
+	<guiddef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\unknwnbase.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<wtypesbase.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\objidlbase.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<unknwnbase.h>
+	<wtypesbase.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\cguid.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\objidl.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<unknwn.h>
+	<wtypes.h>
+	<winapifamily.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\unknwn.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<wtypes.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\urlmon.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<objidl.h>
+	<oleidl.h>
+	<servprov.h>
+	<msxml.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\oleidl.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<objidl.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\servprov.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<objidl.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\msxml.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<unknwn.h>
+	<wtypes.h>
+	<objidl.h>
+	<oaidl.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\oaidl.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<objidl.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\propidl.h
+	<rpc.h>
+	<rpcndr.h>
+	<windows.h>
+	<ole2.h>
+	<wtypes.h>
+	<objidl.h>
+	<oaidl.h>
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\oleauto.h
+	<pshpack8.h>
+	<oaidl.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winioctl.h
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack1.h>
+	<poppack.h>
+	<pshpack1.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winsmcrd.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\scarderr.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winspool.h
+	<_mingw_unicode.h>
+	<prsht.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\prsht.h
+	<_mingw_unicode.h>
+	<pshpack8.h>
+	<pshpack4.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\ole.h
+	<winapifamily.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\commdlg.h
+	<winapifamily.h>
+	<_mingw_unicode.h>
+	<prsht.h>
+	<pshpack1.h>
+	<poppack.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\stralign.h
+	<sec_api/stralign_s.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\sec_api\stralign_s.h
+	<stralign.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\winsvc.h
+	<_mingw.h>
+	<_mingw_unicode.h>
+	<apisetcconv.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\mcx.h
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\imm.h
+	<_mingw_unicode.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\gl.h
+	<windows.h>
+	<stddef.h>
+
+1738705850 c:\program files\codeblocks\mingw\x86_64-w64-mingw32\include\gl\glu.h
+	<GL/gl.h>
+
+1767182376 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\player.h
+	"Shape.h"
+	"Shape.h"
+
+1767171650 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\shape.h
+	<GL/glut.h>
+
+1767182650 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\player.cpp
+	"Player.h"
+	<cmath>
+
+1767171648 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\shape.cpp
+	"Shape.h"
+	<cmath>
+
+1767172362 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\background.h
+	<vector>
+
+1767172546 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\background.cpp
+	"Background.h"
+	"Shape.h"
+	<cstdlib>
+	<cmath>
+
+1767182900 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\enemy.h
+	"Shape.h"
+	"Shape.h"
+
+1767182420 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\enemy.cpp
+	"Enemy.h"
+	<cmath>
+
+1767182465 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\enemymanager.cpp
+	"EnemyManager.h"
+	"BulletManager.h"
+	<cstdlib>
+	<cmath>
+
+1767182551 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\enemymanager.h
+	<vector>
+	"Enemy.h"
+
+1767181701 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\bulletmanager.h
+	<vector>
+	"Bullet.h"
+
+1767181645 c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\include\bullet.h
+
+1767181662 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\bullet.cpp
+	"Bullet.h"
+	"Shape.h"
+	<cmath>
+
+1767181705 source:c:\users\hp\onedrive\desktop\lectures\compurt graphics\project\computer-graphics-project\computer-graphics-project\aether_vanguard\src\bulletmanager.cpp
+	"BulletManager.h"
+
+1767365402 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\main.cpp
+	<GL/glut.h>
+	<cstdlib>
+	<ctime>
+	<cstdio>
+	<cmath>
+	"Player.h"
+	"Background.h"
+	"EnemyManager.h"
+	"BulletManager.h"
+	"Ui.h"
+	"PickupManager.h"
+	"MeteorManager.h"
+
+1767331774 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\bullet.cpp
+	"Bullet.h"
+	"Shape.h"
+	<cmath>
+
+1768237462 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\bullet.h
+
+1767330493 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\shape.h
+	<GL/glut.h>
+
+1767331317 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\bulletmanager.cpp
+	"BulletManager.h"
+
+1768236753 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\bulletmanager.h
+	<vector>
+	"Bullet.h"
+
+1767331340 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\enemy.cpp
+	"Enemy.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1768247534 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\enemy.h
+
+1767365937 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\player.cpp
+	"Player.h"
+	"Shape.h"
+	<cmath>
+
+1768239334 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\player.h
+
+1767257095 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\shape.cpp
+	"Shape.h"
+	<cmath>
+
+1767366348 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\enemymanager.cpp
+	"EnemyManager.h"
+	"BulletManager.h"
+	<cmath>
+	<cstdlib>
+
+1768247233 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\enemymanager.h
+	<vector>
+	"Enemy.h"
+
+1768219295 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\background.h
+	<vector>
+
+1767367337 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\background.cpp
+	"Background.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1767358798 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\ui.cpp
+	"Ui.h"
+	<GL/glut.h>
+	<cstdio>
+	<cmath>
+	"Shape.h"
+
+1768227974 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\ui.h
+
+1768132128 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\pickupmanager.h
+
+1768121888 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\meteormanager.h
+
+1767356072 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\meteormanager.cpp
+	"MeteorManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1767352976 source:c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\src\pickupmanager.cpp
+	"PickupManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1768344361 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\main.cpp
+	<GL/glut.h>
+	<cstdlib>
+	<ctime>
+	<cstdio>
+	<cmath>
+	<SFML/Graphics.hpp>
+	"Player.h"
+	"Background.h"
+	"Enemy.h"
+	"EnemyManager.h"
+	"BulletManager.h"
+	"Ui.h"
+	"PickupManager.h"
+	"MeteorManager.h"
+	"LevelManager.h"
+	"MusicManager.h"
+
+1768328085 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\background.cpp
+	"Background.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1768155149 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\bullet.cpp
+	"Bullet.h"
+	"Shape.h"
+	<cmath>
+
+1768248022 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\bulletmanager.cpp
+	"../include/BulletManager.h"
+
+1768344175 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\enemy.cpp
+	"Enemy.h"
+	"MusicManager.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1768344267 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\enemymanager.cpp
+	"EnemyManager.h"
+	"BulletManager.h"
+	<MusicManager.h>
+	<cmath>
+	<cstdlib>
+
+1768262527 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\meteormanager.cpp
+	"MeteorManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1768249110 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\pickupmanager.cpp
+	"PickupManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1768851073 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\player.cpp
+	"Player.h"
+	"Shape.h"
+	<cmath>
+
+1768155149 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\shape.cpp
+	"Shape.h"
+	<cmath>
+
+1768255273 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\ui.cpp
+	"Ui.h"
+	"Shape.h"
+	<GL/glut.h>
+	<cstdio>
+	<cmath>
+
+1768247948 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\bulletmanager.h
+	<vector>
+	"Bullet.h"
+
+1768155149 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\bullet.h
+
+1768311017 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\levelmanager.cpp
+	"LevelManager.h"
+	<cmath>
+
+1768295862 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\levelmanager.h
+
+1768250229 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\background.h
+	<vector>
+
+1768155149 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\shape.h
+	<GL/glut.h>
+
+1768314021 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\enemy.h
+
+1768315810 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\enemymanager.h
+	<vector>
+	"Enemy.h"
+
+1768255138 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\player.h
+
+1768254592 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\ui.h
+
+1768251141 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\pickupmanager.h
+
+1768251130 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\meteormanager.h
+
+1768247195 c:\users\hp\downloads\aether_vanguard_refactored\aether_vanguard\include\levelmanager.h
+
+1768320222 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\mysystem.cpp
+	"mysystem.h"
+
+1768320222 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\mysystem.h
+
+1768344499 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\src\musicmanager.cpp
+	"MusicManager.h"
+	<iostream>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics.hpp
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CircleShape.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/ConvexShape.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Font.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Image.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RectangleShape.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/RenderTexture.hpp>
+	<SFML/Graphics/RenderWindow.hpp>
+	<SFML/Graphics/Shader.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/Graphics/Sprite.hpp>
+	<SFML/Graphics/StencilMode.hpp>
+	<SFML/Graphics/Text.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/Graphics/VertexBuffer.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/Window.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\blendmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\export.hpp
+	<SFML/Config.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\config.hpp
+	"TargetConditionals.h"
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\circleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/System/Vector2.hpp>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\shape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/Vector2.hpp>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\color.hpp
+	<cstdint>
+	<SFML/Graphics/Color.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\color.inl
+	<SFML/Graphics/Color.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\drawable.hpp
+	<SFML/Graphics/Export.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\primitivetype.hpp
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\rect.hpp
+	<SFML/System/Vector2.hpp>
+	<optional>
+	<SFML/Graphics/Rect.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\vector2.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Angle.hpp>
+	<SFML/System/Vector2.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\export.hpp
+	<SFML/Config.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\angle.hpp
+	<SFML/System/Angle.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\angle.inl
+	<SFML/System/Angle.hpp>
+	<cassert>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\vector2.inl
+	<SFML/System/Vector2.hpp>
+	<cassert>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\rect.inl
+	<SFML/Graphics/Rect.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\renderstates.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/CoordinateType.hpp>
+	<SFML/Graphics/StencilMode.hpp>
+	<SFML/Graphics/Transform.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\coordinatetype.hpp
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\stencilmode.hpp
+	<SFML/Graphics/Export.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\transform.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<array>
+	<SFML/Graphics/Transform.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\transform.inl
+	<SFML/Graphics/Transform.hpp>
+	<array>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\transformable.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Angle.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\vertexarray.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<vector>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\vertex.hpp
+	<SFML/Graphics/Color.hpp>
+	<SFML/System/Vector2.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\convexshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<vector>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\font.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glyph.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/System/Vector2.hpp>
+	<filesystem>
+	<memory>
+	<string>
+	<string_view>
+	<unordered_map>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\glyph.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\texture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/CoordinateType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/Vector2.hpp>
+	<filesystem>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\glresource.hpp
+	<SFML/Window/Export.hpp>
+	<memory>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\export.hpp
+	<SFML/Config.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\image.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/System/Vector2.hpp>
+	<filesystem>
+	<optional>
+	<string_view>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\rectangleshape.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Shape.hpp>
+	<SFML/System/Vector2.hpp>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\rendertarget.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/BlendMode.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/CoordinateType.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/StencilMode.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<SFML/Graphics/View.hpp>
+	<SFML/System/Vector2.hpp>
+	<array>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\view.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/Transform.hpp>
+	<SFML/System/Angle.hpp>
+	<SFML/System/Vector2.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\rendertexture.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Graphics/Texture.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/System/Vector2.hpp>
+	<memory>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\contextsettings.hpp
+	<SFML/Config.hpp>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\renderwindow.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/RenderTarget.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowEnums.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/System/Vector2.hpp>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\videomode.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+	<vector>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\window.hpp
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/Window/WindowBase.hpp>
+	<SFML/Window/WindowEnums.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Time.hpp>
+	<memory>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\windowbase.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/Vulkan.hpp>
+	<SFML/Window/WindowEnums.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Vector2.hpp>
+	<memory>
+	<optional>
+	<cstdint>
+	<SFML/Window/WindowBase.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\vulkan.hpp
+	<SFML/Window/Export.hpp>
+	<vector>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\windowenums.hpp
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\windowhandle.hpp
+	<SFML/Config.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\time.hpp
+	<chrono>
+	<cstdint>
+	<SFML/System/Time.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\time.inl
+	<SFML/System/Time.hpp>
+	<ratio>
+	<cassert>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\windowbase.inl
+	<SFML/Window/Event.hpp>
+	<SFML/Window/WindowBase.hpp>
+	<type_traits>
+	<utility>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\event.hpp
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/System/Vector2.hpp>
+	<type_traits>
+	<variant>
+	<SFML/Window/Event.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\joystick.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/String.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\string.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Utf.hpp>
+	<locale>
+	<string>
+	<cstddef>
+	<cstdint>
+	<SFML/System/String.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\utf.hpp
+	<SFML/Config.hpp>
+	<array>
+	<locale>
+	<cstdint>
+	<cstdlib>
+	<SFML/System/Utf.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\utf.inl
+	<SFML/System/Utf.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\string.inl
+	<SFML/System/String.hpp>
+	<iterator>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\keyboard.hpp
+	<SFML/Window/Export.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\mouse.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\sensor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector3.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\vector3.hpp
+	<SFML/System/Export.hpp>
+	<SFML/System/Vector3.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\vector3.inl
+	<SFML/System/Vector3.hpp>
+	<cassert>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\event.inl
+	<SFML/Window/Event.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\clock.hpp
+	<SFML/System/Export.hpp>
+	<chrono>
+	<ratio>
+	<type_traits>
+	<SFML/System/SuspendAwareClock.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\suspendawareclock.hpp
+	<SFML/System/Export.hpp>
+	<chrono>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\shader.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<SFML/Window/GlResource.hpp>
+	<filesystem>
+	<string>
+	<string_view>
+	<unordered_map>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\glsl.hpp
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+	<cstddef>
+	<SFML/Graphics/Glsl.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\glsl.inl
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Glsl.hpp>
+	<array>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\sprite.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/Vertex.hpp>
+	<array>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\text.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Color.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/Rect.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Graphics/Transformable.hpp>
+	<SFML/Graphics/VertexArray.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Vector2.hpp>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\graphics\vertexbuffer.hpp
+	<SFML/Graphics/Export.hpp>
+	<SFML/Graphics/Drawable.hpp>
+	<SFML/Graphics/PrimitiveType.hpp>
+	<SFML/Graphics/RenderStates.hpp>
+	<SFML/Window/GlResource.hpp>
+	<cstddef>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window.hpp
+	<SFML/Window/Clipboard.hpp>
+	<SFML/Window/Context.hpp>
+	<SFML/Window/ContextSettings.hpp>
+	<SFML/Window/Cursor.hpp>
+	<SFML/Window/Event.hpp>
+	<SFML/Window/Joystick.hpp>
+	<SFML/Window/Keyboard.hpp>
+	<SFML/Window/Mouse.hpp>
+	<SFML/Window/Sensor.hpp>
+	<SFML/Window/Touch.hpp>
+	<SFML/Window/VideoMode.hpp>
+	<SFML/Window/Window.hpp>
+	<SFML/Window/WindowEnums.hpp>
+	<SFML/Window/WindowHandle.hpp>
+	<SFML/System.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\clipboard.hpp
+	<SFML/Window/Export.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\context.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/Window/GlResource.hpp>
+	<SFML/System/Vector2.hpp>
+	<memory>
+	<string_view>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\cursor.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+	<memory>
+	<optional>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\window\touch.hpp
+	<SFML/Window/Export.hpp>
+	<SFML/System/Vector2.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Angle.hpp>
+	<SFML/System/Clock.hpp>
+	<SFML/System/Err.hpp>
+	<SFML/System/Exception.hpp>
+	<SFML/System/FileInputStream.hpp>
+	<SFML/System/InputStream.hpp>
+	<SFML/System/MemoryInputStream.hpp>
+	<SFML/System/Sleep.hpp>
+	<SFML/System/String.hpp>
+	<SFML/System/Time.hpp>
+	<SFML/System/Utf.hpp>
+	<SFML/System/Vector2.hpp>
+	<SFML/System/Vector3.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\err.hpp
+	<SFML/System/Export.hpp>
+	<iosfwd>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\exception.hpp
+	<SFML/System/Export.hpp>
+	<stdexcept>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\fileinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<filesystem>
+	<memory>
+	<cstdint>
+	<cstdio>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\inputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<optional>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\memoryinputstream.hpp
+	<SFML/Config.hpp>
+	<SFML/System/Export.hpp>
+	<SFML/System/InputStream.hpp>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\system\sleep.hpp
+	<SFML/System/Export.hpp>
+
+1768339311 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard\include\musicmanager.h
+	<SFML/Audio.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio.hpp
+	<SFML/Audio/InputSoundFile.hpp>
+	<SFML/Audio/Listener.hpp>
+	<SFML/Audio/Music.hpp>
+	<SFML/Audio/OutputSoundFile.hpp>
+	<SFML/Audio/PlaybackDevice.hpp>
+	<SFML/Audio/Sound.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundBufferRecorder.hpp>
+	<SFML/Audio/SoundFileFactory.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<SFML/System.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\inputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundFileReader.hpp>
+	<filesystem>
+	<memory>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\export.hpp
+	<SFML/Config.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundfilereader.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<optional>
+	<vector>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundchannel.hpp
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\listener.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/System/Angle.hpp>
+	<SFML/System/Vector3.hpp>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\music.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundStream.hpp>
+	<filesystem>
+	<memory>
+	<optional>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundstream.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<SFML/System/Time.hpp>
+	<memory>
+	<optional>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundsource.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/AudioResource.hpp>
+	<SFML/System/Angle.hpp>
+	<SFML/System/Vector3.hpp>
+	<functional>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\audioresource.hpp
+	<SFML/Audio/Export.hpp>
+	<memory>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\outputsoundfile.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<SFML/Audio/SoundFileWriter.hpp>
+	<filesystem>
+	<memory>
+	<vector>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundfilewriter.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<filesystem>
+	<vector>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\playbackdevice.hpp
+	<SFML/Audio/Export.hpp>
+	<optional>
+	<string>
+	<vector>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\sound.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundSource.hpp>
+	<memory>
+	<cstdlib>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundbuffer.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<SFML/System/Time.hpp>
+	<filesystem>
+	<unordered_set>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundbufferrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundBuffer.hpp>
+	<SFML/Audio/SoundRecorder.hpp>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundrecorder.hpp
+	<SFML/Audio/Export.hpp>
+	<SFML/Audio/SoundChannel.hpp>
+	<memory>
+	<string>
+	<vector>
+	<cstddef>
+	<cstdint>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundfilefactory.hpp
+	<SFML/Audio/Export.hpp>
+	<filesystem>
+	<memory>
+	<unordered_map>
+	<cstddef>
+	<SFML/Audio/SoundFileFactory.inl>
+
+1768322780 c:\users\hp\downloads\sfml-3.0.2-windows-gcc-14.2.0-mingw-64-bit\sfml-3.0.2\include\sfml\audio\soundfilefactory.inl
+	<SFML/Audio/SoundFileFactory.hpp>
+	<memory>
+
+1768898853 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\main.cpp
+	<GL/glut.h>
+	"GameManager.h"
+
+1768328085 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\background.cpp
+	"Background.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1768155149 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\bullet.cpp
+	"Bullet.h"
+	"Shape.h"
+	<cmath>
+
+1768248022 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\bulletmanager.cpp
+	"../include/BulletManager.h"
+
+1768247948 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\bulletmanager.h
+	<vector>
+	"Bullet.h"
+
+1768155149 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\bullet.h
+
+1768899488 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\enemy.cpp
+	"Enemy.h"
+	"MusicManager.h"
+	"Shape.h"
+	<cmath>
+	<cstdlib>
+
+1768902459 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\enemymanager.cpp
+	"EnemyManager.h"
+	"BulletManager.h"
+	"MusicManager.h"
+	<cmath>
+	<cstdlib>
+
+1768311017 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\levelmanager.cpp
+	"LevelManager.h"
+	<cmath>
+
+1768899099 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\meteormanager.cpp
+	"MeteorManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1768344499 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\musicmanager.cpp
+	"MusicManager.h"
+	<iostream>
+
+1768249110 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\pickupmanager.cpp
+	"PickupManager.h"
+	<cstdlib>
+	<cmath>
+	<GL/glut.h>
+	"Shape.h"
+
+1768901268 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\player.cpp
+	"Player.h"
+	"Shape.h"
+	<cmath>
+
+1768155149 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\shape.cpp
+	"Shape.h"
+	<cmath>
+
+1768255273 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\ui.cpp
+	"Ui.h"
+	"Shape.h"
+	<GL/glut.h>
+	<cstdio>
+	<cmath>
+
+1768898814 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\gamemanager.h
+	<GL/glut.h>
+	"Player.h"
+	"Background.h"
+	"EnemyManager.h"
+	"BulletManager.h"
+	"Ui.h"
+	"PickupManager.h"
+	"MeteorManager.h"
+	"LevelManager.h"
+	"MusicManager.h"
+
+1768255138 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\player.h
+
+1768250229 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\background.h
+	<vector>
+
+1768902450 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\enemymanager.h
+	<vector>
+	"Enemy.h"
+
+1768899191 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\enemy.h
+
+1768254592 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\ui.h
+
+1768251141 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\pickupmanager.h
+
+1768251130 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\meteormanager.h
+
+1768902796 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\levelmanager.h
+
+1768339311 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\musicmanager.h
+	<SFML/Audio.hpp>
+
+1768155149 c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\include\shape.h
+	<GL/glut.h>
+
+1768898824 source:c:\users\hp\onedrive\documents\aether_vanguard\aether_vanguard - copy\src\gamemanager.cpp
+	"GameManager.h"
+	<cstdlib>
+	<ctime>
+	<cstdio>
+	<cmath>
+
